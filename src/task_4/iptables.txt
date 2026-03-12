@@ -1,0 +1,5 @@
+Chain INPUT (policy ACCEPT 40758 packets, 38M bytes)
+ pkts bytes target     prot opt in     out     source               destination         
+40758   38M LIBVIRT_INP  0    --  *      *       0.0.0.0/0            0.0.0.0/0           
+    0     0 DROP       6    --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80
+    0     0 DROP       6    --  *      *       0.0.0.0/0            0.0.0.0/0            tcp dpt:80

@@ -1,0 +1,1 @@
+0 0 * * * /usr/sbin/logwatch --output mail --mailto your_email@gmail.com --detail high
